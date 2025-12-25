@@ -1,0 +1,5 @@
+#include<stdio.h>
+int main(){
+printf("semthe buy");
+return 0;
+}
